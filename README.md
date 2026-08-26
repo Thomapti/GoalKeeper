@@ -3,13 +3,13 @@
 
 **GoalKeeper** is a simple, 100% offline Android application designed to help you track personal goals, manage schedules with individual timers, organize goals into custom collections, and analyze your productivity through a daily statistics dashboard.
 
----
+
 
 ##  Purpose
 
 GoalKeeper helps you stay disciplined and accountable without distractions. It operates entirely offline, keeping all your data secure and stored locally on your device—no account registration or internet connection required.
 
----
+
 
 ##  Features
 
@@ -24,7 +24,7 @@ GoalKeeper helps you stay disciplined and accountable without distractions. It o
   - Total Delayed Time
 - **100% Offline & Private:** No network permissions, no tracking, and no data leaves your phone.
 
----
+
 
 ##  Installation
 
