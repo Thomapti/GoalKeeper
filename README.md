@@ -1,1 +1,1 @@
-# GoalKeeper---A-goal-manegement-app-with-scheduled-time-and-timer
+# GoalKeeper___A goal manegement app with scheduled time and timer
