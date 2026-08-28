@@ -1,4 +1,4 @@
-# GoalKeeper---A goal manegement app with scheduled time and timer
+# GoalKeeper - A goal manegement app with scheduled time and timer
 
 
 **GoalKeeper** is a simple, 100% offline Android application designed to help you track personal goals, manage schedules with individual timers, organize goals into custom collections, and analyze your productivity through a daily statistics dashboard.
